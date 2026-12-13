@@ -2,21 +2,24 @@
   font-family: 'Nunito Sans', sans-serif;
 }
 
-.navbar-nav > li > a {
-  color: black !important;
-  border-radius: 5px;
-  transition: background-color 0.2s ease, color 0.2s ease;
+.navbar-nav .nav-link {
+  color: #000000 !important;
+  border-radius: 5px !important;
+  overflow: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease !important;
 }
 
-.navbar-nav > li > a:hover {
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
   background-color: #df4759;
-  background-image: none;
-  color: white !important;
+  color: #ffffff !important;
+  border-radius: 5px !important;
 }
 
-.navbar-nav > li > a.active {
+.navbar-nav .nav-link.active {
   background-color: #E64848;
-  color: white !important;
+  color: #ffffff !important;
+  border-radius: 5px !important;
 }
 
 
